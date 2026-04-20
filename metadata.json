@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard: AI Phishing Link Detector",
+  "description": "An AI-powered tool that analyzes URLs and text snippets to classify them as Safe or Suspicious, providing detailed explanations for its findings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
